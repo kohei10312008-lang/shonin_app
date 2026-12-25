@@ -1,5 +1,5 @@
 /* 消防吏員 昇任試験対策｜司令補 Service Worker */
-const CACHE = 'shonin_app-pwa-v1';
+const CACHE = 'shonin_app-pwa-v2';
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
